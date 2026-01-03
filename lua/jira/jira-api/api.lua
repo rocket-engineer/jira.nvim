@@ -18,6 +18,7 @@ local function get_env()
   env.email = os.getenv("JIRA_EMAIL") or config.options.jira.email
   env.token = os.getenv("JIRA_TOKEN") or config.options.jira.token
   env.type = (os.getenv("JIRA_AUTH_TYPE") or config.options.jira.type or "basic"):lower()
+  env.api_version = os.getenv("JIRA_REST_API_VERSION") or config.options.jira.api_version
   env.limit = config.options.jira.limit
 
   return env

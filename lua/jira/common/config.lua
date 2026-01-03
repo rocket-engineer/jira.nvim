@@ -10,6 +10,7 @@ local FALLBACKS = {
 
 ---@class JiraAuthOptions
 ---@field base string URL of your Jira instance (e.g. https://your-domain.atlassian.net)
+---@field api_version? 2|3 REST API version (default: 3)
 ---@field email? string Your Jira email (required for basic auth)
 ---@field token string Your Jira API token or PAT
 ---@field type? "basic"|"pat" Authentication type (default: "basic")
@@ -22,6 +23,7 @@ local FALLBACKS = {
 M.defaults = {
   jira = {
     base = "",
+    api_version = 3,
     email = "",
     token = "",
     type = "basic",
